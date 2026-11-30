@@ -7,7 +7,6 @@ Business website for DC Metro Construction, a commercial and residential constru
 - **Home** (`index.html`) — Hero section, services overview, stats, and call-to-action
 - **About** (`about.html`) — Company background and team info
 - **Services** (`services.html`) — Commercial, residential, renovation, design-build, project management, and pre-construction planning
-- **Projects** (`projects.html`) — Portfolio of completed work
 - **Contact** (`contact.html`) — Quote request form with service, budget, and timeline fields
 
 ## Quote Request System

@@ -1,0 +1,6 @@
+# Retire the portfolio page. It listed twelve projects that were never built,
+# with invented completion dates, square footage and stock photography. Removed
+# 2026-11-30 rather than published. Redirect so any indexed or linked URL lands
+# somewhere useful instead of 404ing.
+RewriteEngine On
+RewriteRule ^projects\.html$ /services.html [R=301,L]

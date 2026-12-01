@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about DC Metro Construction - excellence in commercial and residential construction across South Metro Atlanta.">
+    <meta property="og:title" content="About Us | DC Metro Construction">
+    <meta property="og:description" content="Excellence in commercial and residential construction across South Metro Atlanta.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta property="og:url" content="https://dcmetroconstructionga.com/about.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Us | DC Metro Construction">
+    <meta name="twitter:description" content="Excellence in commercial and residential construction across South Metro Atlanta.">
+    <meta name="twitter:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta name="theme-color" content="#1a5f7a">
+    <link rel="canonical" href="https://dcmetroconstructionga.com/about.html">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="gFrdOhKLWPoPghplno1GlSbq6dI7V1OtoIwjWRnPcas">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <title>About Us | DC Metro Construction</title>
+    <link rel="stylesheet" href="css/styles.css?v=f173fcdf">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">&#9670;</span>
+                    <span class="logo-text">DC <span>Metro</span></span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>About Us</h1>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span aria-current="page">About Us</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- About Introduction -->
+    <section class="about-intro">
+        <div class="container">
+            <div class="about-intro-grid">
+                <div class="about-intro-content">
+                    <span class="section-tag">Our Story</span>
+                    <h2>Building Excellence in South Metro Atlanta</h2>
+                    <p>DC Metro Construction was founded with a simple mission: to deliver exceptional construction services that exceed client expectations while maintaining the highest standards of quality, safety, and integrity.</p>
+                    <p>We have grown into one of the most trusted construction firms in South Metro Atlanta. We have completed projects ranging from luxury residential homes to major commercial developments.</p>
+                    <p>Our success is built on strong relationships with our clients, subcontractors, and community. We believe that open communication, transparent processes, and a commitment to excellence are the foundations of every successful project.</p>
+                </div>
+                <div class="about-intro-image">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=500&fit=crop" alt="Construction crew on site">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">Our Mission</span>
+                    <h2>Creating Lasting Value Through Quality Construction</h2>
+                    <p>Our mission is to be the most trusted and respected construction company in South Metro Atlanta by consistently delivering projects that are completed on time, within budget, and to the highest quality standards.</p>
+                    <p>We are committed to:</p>
+                    <ul class="about-features">
+                        <li>
+                            <span class="feature-icon">&#10003;</span>
+                            <span>Exceeding client expectations on every project</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">&#10003;</span>
+                            <span>Maintaining the highest safety standards</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">&#10003;</span>
+                            <span>Building sustainable and environmentally responsible structures</span>
+                        </li>
+                        <li>
+                            <span class="feature-icon">&#10003;</span>
+                            <span>Fostering long-term relationships with our partners</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-images">
+                    <div class="about-img-1">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&h=400&fit=crop" alt="Construction planning meeting">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What Drives Us</span>
+                <h2 class="section-title">Our Core Values</h2>
+                <p class="section-subtitle">These principles guide every decision we make and every project we undertake.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Integrity</h3>
+                    <p>We conduct business with honesty, transparency, and ethical standards that build trust with our clients and partners.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"/>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                        </svg>
+                    </div>
+                    <h3>Excellence</h3>
+                    <p>We pursue the highest quality in every aspect of our work, from planning and design to construction and delivery.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Teamwork</h3>
+                    <p>We believe that collaboration between our team, clients, and partners leads to the best outcomes.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>We embrace new technologies and methods that improve efficiency, sustainability, and project outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Team -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Leadership</span>
+                <h2 class="section-title">Meet the Team</h2>
+                <p class="section-subtitle">The experienced professionals leading DC Metro Construction to continued success.</p>
+            </div>
+            <p class="section-subtitle">Meet our team — contact us to learn more about our leadership and expertise.</p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Build Together?</h2>
+                <p>Partner with a construction company that shares your vision for excellence.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-white btn-lg">Contact Us Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">&#9670;</span>
+                        <span class="logo-text">DC <span>Metro</span></span>
+                    </a>
+                    <p>Building excellence across South Metro Atlanta. Quality construction, on time and on budget.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#commercial">Commercial Construction</a></li>
+                        <li><a href="services.html#residential">Residential Construction</a></li>
+                        <li><a href="services.html#renovation">Renovations</a></li>
+                        <li><a href="services.html#design-build">Design-Build</a></li>
+                        <li><a href="services.html#management">Project Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DC Metro Construction. All Rights Reserved. | Powered by <a href="https://ipwebsolutions.net" target="_blank" rel="noopener" class="powered-by" style="display:inline-flex;align-items:center;gap:6px;vertical-align:middle;"><img src="images/ipw-logo-white.png" alt="IP Web Solutions" style="height:28px;vertical-align:middle;"> IP Web Solutions</a></p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <noscript><style>.service-card,.value-card,.team-card,.testimonial-card,.why-feature,.timeline-item{opacity:1}</style></noscript>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dcmetroconstructionga.com/" },
+            { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://dcmetroconstructionga.com/about.html" }
+        ]
+    }
+    </script>
+    <script src="js/main.js?v=3ecdf9c5"></script>
+    <script src="https://ronb.ipwebsolutions.net/api/ga4.js" data-ga4="G-MFQFSL4HRY" async></script>
+    <script src="https://ronb.ipwebsolutions.net/api/tracker.js" data-business="dc-metro" defer></script>
+</body>
+</html>

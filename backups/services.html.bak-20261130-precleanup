@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DC Metro Construction offers comprehensive construction services including commercial, residential, renovations, design-build, and project management in South Metro Atlanta.">
+    <meta property="og:title" content="Our Services | DC Metro Construction">
+    <meta property="og:description" content="Comprehensive construction services including commercial, residential, renovations, design-build, and project management in South Metro Atlanta.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta property="og:url" content="https://dcmetroconstructionga.com/services.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Services | DC Metro Construction">
+    <meta name="twitter:description" content="Comprehensive construction services including commercial, residential, renovations, design-build, and project management in South Metro Atlanta.">
+    <meta name="twitter:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta name="theme-color" content="#1a5f7a">
+    <link rel="canonical" href="https://dcmetroconstructionga.com/services.html">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="gFrdOhKLWPoPghplno1GlSbq6dI7V1OtoIwjWRnPcas">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <title>Our Services | DC Metro Construction</title>
+    <link rel="stylesheet" href="css/styles.css?v=f173fcdf">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">&#9670;</span>
+                    <span class="logo-text">DC <span>Metro</span></span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span aria-current="page">Services</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail" id="commercial">
+        <div class="container">
+            <div class="service-detail-item">
+                <div class="service-detail-content">
+                    <span class="section-tag">Commercial</span>
+                    <h2>Commercial Construction</h2>
+                    <p>DC Metro Construction delivers exceptional commercial construction services for businesses of all sizes. From ground-up construction to tenant improvements, we bring expertise and precision to every commercial project.</p>
+                    <p>Our commercial construction team has completed projects across various sectors including office buildings, retail centers, industrial facilities, and mixed-use developments throughout the South Metro Atlanta.</p>
+                    <ul class="service-detail-list">
+                        <li>Office Buildings & Corporate Headquarters</li>
+                        <li>Retail Centers & Shopping Malls</li>
+                        <li>Industrial & Warehouse Facilities</li>
+                        <li>Healthcare & Medical Facilities</li>
+                        <li>Educational Institutions</li>
+                        <li>Hospitality & Restaurant Construction</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=450&fit=crop" alt="Commercial construction building">
+                </div>
+            </div>
+
+            <div class="service-detail-item" id="residential">
+                <div class="service-detail-content">
+                    <span class="section-tag">Residential</span>
+                    <h2>Residential Construction</h2>
+                    <p>Create your dream home with DC Metro Construction's custom residential services. We specialize in building luxury homes, multi-family residences, and high-end custom properties that reflect your unique vision and lifestyle.</p>
+                    <p>Our residential team works closely with homeowners, architects, and designers to deliver homes that combine innovative design with superior craftsmanship.</p>
+                    <ul class="service-detail-list">
+                        <li>Custom Home Construction</li>
+                        <li>Luxury Estate Development</li>
+                        <li>Multi-Family Residences</li>
+                        <li>Townhomes & Condominiums</li>
+                        <li>High-End Finishes & Detailing</li>
+                        <li>Smart Home Integration</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=450&fit=crop" alt="Luxury residential home">
+                </div>
+            </div>
+
+            <div class="service-detail-item" id="renovation">
+                <div class="service-detail-content">
+                    <span class="section-tag">Renovation</span>
+                    <h2>Renovations & Remodeling</h2>
+                    <p>Transform your existing space with our comprehensive renovation and remodeling services. Whether you're updating an aging facility or reimagining your home, DC Metro Construction brings expertise to every renovation project.</p>
+                    <p>We specialize in both commercial and residential renovations, working efficiently to minimize disruption while maximizing results.</p>
+                    <ul class="service-detail-list">
+                        <li>Complete Building Renovations</li>
+                        <li>Kitchen & Bathroom Remodeling</li>
+                        <li>Office Space Modernization</li>
+                        <li>Historic Building Restoration</li>
+                        <li>Tenant Improvements</li>
+                        <li>ADA Compliance Upgrades</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=600&h=450&fit=crop" alt="Renovation work in progress">
+                </div>
+            </div>
+
+            <div class="service-detail-item" id="design-build">
+                <div class="service-detail-content">
+                    <span class="section-tag">Design-Build</span>
+                    <h2>Design-Build Services</h2>
+                    <p>Experience seamless project delivery with our integrated design-build services. By combining design and construction under one roof, we offer a streamlined approach that saves time, reduces costs, and ensures better communication throughout your project.</p>
+                    <p>Our in-house team of architects, engineers, and construction professionals work together from concept to completion.</p>
+                    <ul class="service-detail-list">
+                        <li>Single-Source Accountability</li>
+                        <li>Integrated Project Delivery</li>
+                        <li>Faster Project Completion</li>
+                        <li>Cost-Effective Solutions</li>
+                        <li>Enhanced Communication</li>
+                        <li>Value Engineering</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=450&fit=crop" alt="Design and planning">
+                </div>
+            </div>
+
+            <div class="service-detail-item" id="management">
+                <div class="service-detail-content">
+                    <span class="section-tag">Management</span>
+                    <h2>Project Management</h2>
+                    <p>Trust your project to experienced professionals with DC Metro Construction's comprehensive project management services. We provide expert oversight, coordination, and control to ensure your project is completed on time and within budget.</p>
+                    <p>Our project managers bring decades of combined experience to effectively manage all aspects of your construction project.</p>
+                    <ul class="service-detail-list">
+                        <li>Full Project Oversight</li>
+                        <li>Schedule Management</li>
+                        <li>Budget Control & Reporting</li>
+                        <li>Quality Assurance Programs</li>
+                        <li>Subcontractor Coordination</li>
+                        <li>Risk Management</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&h=450&fit=crop" alt="Project management meeting">
+                </div>
+            </div>
+
+            <div class="service-detail-item" id="preconstruction">
+                <div class="service-detail-content">
+                    <span class="section-tag">Pre-Construction</span>
+                    <h2>Pre-Construction Planning</h2>
+                    <p>Set your project up for success with thorough pre-construction planning services. We provide comprehensive analysis, budgeting, and planning to identify opportunities and challenges before construction begins.</p>
+                    <p>Our pre-construction services help you make informed decisions and optimize your project for success.</p>
+                    <ul class="service-detail-list">
+                        <li>Feasibility Studies</li>
+                        <li>Cost Estimation & Budgeting</li>
+                        <li>Value Engineering</li>
+                        <li>Site Analysis & Selection</li>
+                        <li>Permitting Assistance</li>
+                        <li>Scheduling & Phasing Plans</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+                </div>
+                <div class="service-detail-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=450&fit=crop" alt="Pre-construction planning">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How We Work</span>
+                <h2 class="section-title">Our Construction Process</h2>
+                <p class="section-subtitle">A proven methodology that ensures successful project delivery every time.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-card">
+                    <div class="process-number">1</div>
+                    <h3>Consultation</h3>
+                    <p>We meet to understand your vision, requirements, and budget.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">2</div>
+                    <h3>Planning</h3>
+                    <p>Detailed planning, design coordination, and value engineering.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">3</div>
+                    <h3>Permitting</h3>
+                    <p>We handle all permits and regulatory approvals.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">4</div>
+                    <h3>Construction</h3>
+                    <p>Expert execution with regular updates and quality control.</p>
+                </div>
+                <div class="process-card">
+                    <div class="process-number">5</div>
+                    <h3>Delivery</h3>
+                    <p>Final inspection, handover, and ongoing support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Our Services -->
+    <section class="section">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content">
+                    <span class="section-tag">Why Choose Us</span>
+                    <h2 class="section-title">The DC Metro Advantage</h2>
+                    <p>When you choose DC Metro Construction for your project, you're partnering with a team that's committed to your success.</p>
+                    <div class="why-us-features">
+                        <div class="why-feature">
+                            <div class="why-icon">&#10003;</div>
+                            <div class="why-text">
+                                <h3>Experienced Team</h3>
+                                <p>Deep expertise across all construction sectors in South Metro Atlanta.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-icon">&#10003;</div>
+                            <div class="why-text">
+                                <h3>On-Time Delivery</h3>
+                                <p>We prioritize meeting deadlines on every project we take on.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-icon">&#10003;</div>
+                            <div class="why-text">
+                                <h3>Fixed-Price Contracts</h3>
+                                <p>Transparent pricing with no surprises or hidden costs.</p>
+                            </div>
+                        </div>
+                        <div class="why-feature">
+                            <div class="why-icon">&#10003;</div>
+                            <div class="why-text">
+                                <h3>Quality Guarantee</h3>
+                                <p>Industry-leading warranty on all workmanship and materials.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-us-image">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=800&fit=crop" alt="Construction crew on site">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Contact us today for a free consultation and detailed project estimate.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-white btn-lg">Get a Free Quote</a>
+                    <a href="tel:+14707207628" class="btn btn-outline-white btn-lg">Call (470) 720-7628</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">&#9670;</span>
+                        <span class="logo-text">DC <span>Metro</span></span>
+                    </a>
+                    <p>Building excellence across South Metro Atlanta. Quality construction, on time and on budget.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#commercial">Commercial Construction</a></li>
+                        <li><a href="services.html#residential">Residential Construction</a></li>
+                        <li><a href="services.html#renovation">Renovations</a></li>
+                        <li><a href="services.html#design-build">Design-Build</a></li>
+                        <li><a href="services.html#management">Project Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DC Metro Construction. All Rights Reserved. | Powered by <a href="https://ipwebsolutions.net" target="_blank" rel="noopener" class="powered-by" style="display:inline-flex;align-items:center;gap:6px;vertical-align:middle;"><img src="images/ipw-logo-white.png" alt="IP Web Solutions" style="height:28px;vertical-align:middle;"> IP Web Solutions</a></p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <noscript><style>.service-card,.value-card,.team-card,.testimonial-card,.why-feature,.timeline-item{opacity:1}</style></noscript>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dcmetroconstructionga.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://dcmetroconstructionga.com/services.html" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Construction",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "DC Metro Construction",
+            "url": "https://dcmetroconstructionga.com"
+        },
+        "areaServed": {
+            "@type": "Place",
+            "name": "South Metro Atlanta"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Construction Services",
+            "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Construction" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Residential Construction" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Renovations & Remodeling" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Design-Build Services" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Project Management" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pre-Construction Planning" } }
+            ]
+        }
+    }
+    </script>
+    <script src="js/main.js?v=3ecdf9c5"></script>
+    <script src="https://ronb.ipwebsolutions.net/api/ga4.js" data-ga4="G-MFQFSL4HRY" async></script>
+    <script src="https://ronb.ipwebsolutions.net/api/tracker.js" data-business="dc-metro" defer></script>
+</body>
+</html>

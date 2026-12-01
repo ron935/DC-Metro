@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact DC Metro Construction for your construction project needs. Get a free quote for commercial, residential, or renovation projects in South Metro Atlanta.">
+    <meta property="og:title" content="Contact Us | DC Metro Construction">
+    <meta property="og:description" content="Get a free quote for commercial, residential, or renovation projects in South Metro Atlanta.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta property="og:url" content="https://dcmetroconstructionga.com/contact.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Us | DC Metro Construction">
+    <meta name="twitter:description" content="Get a free quote for commercial, residential, or renovation projects in South Metro Atlanta.">
+    <meta name="twitter:image" content="https://dcmetroconstructionga.com/images/og-image.jpg">
+    <meta name="theme-color" content="#1a5f7a">
+    <link rel="canonical" href="https://dcmetroconstructionga.com/contact.html">
+    <meta name="robots" content="index, follow">
+    <meta name="google-site-verification" content="gFrdOhKLWPoPghplno1GlSbq6dI7V1OtoIwjWRnPcas">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <title>Contact Us | DC Metro Construction</title>
+    <link rel="stylesheet" href="css/styles.css?v=f173fcdf">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">&#9670;</span>
+                    <span class="logo-text">DC <span>Metro</span></span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span aria-current="page">Contact</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Let's Build Something Great Together</h2>
+                    <p>Ready to start your construction project? Contact us today for a free consultation and detailed estimate. Our team is here to answer your questions and help bring your vision to life.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Our Office</h4>
+                                <p>Serving South Metro Atlanta, GA</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+14707207628">(470) 720-7628</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+                                <p>Saturday: 8:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="contact-social-links">
+                            <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                            <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                            <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                            <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h3>Request a Free Quote</h3>
+                    <button type="button" id="testFillBtn" style="display:none; margin-bottom: 15px; padding: 8px 16px; background: #6b7280; color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 0.875rem;">Fill Test Data</button>
+                    <form id="contactForm">
+                        <input type="hidden" name="business" value="dc-metro">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="John Smith" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(470) 720-7628" autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company" placeholder="Your Company" autocomplete="organization">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="commercial">Commercial Construction</option>
+                                <option value="residential">Residential Construction</option>
+                                <option value="renovation">Renovations & Remodeling</option>
+                                <option value="design-build">Design-Build Services</option>
+                                <option value="management">Project Management</option>
+                                <option value="preconstruction">Pre-Construction Planning</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="budget">Estimated Budget</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Select budget range...</option>
+                                    <option value="under-100k">Under $100,000</option>
+                                    <option value="100k-500k">$100,000 - $500,000</option>
+                                    <option value="500k-1m">$500,000 - $1,000,000</option>
+                                    <option value="1m-5m">$1,000,000 - $5,000,000</option>
+                                    <option value="over-5m">Over $5,000,000</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="timeline">Project Timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">Select timeline...</option>
+                                    <option value="immediate">Immediate (Within 1 month)</option>
+                                    <option value="1-3months">1-3 Months</option>
+                                    <option value="3-6months">3-6 Months</option>
+                                    <option value="6-12months">6-12 Months</option>
+                                    <option value="planning">Still Planning</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Please describe your project, including location, size, and any specific requirements..." required></textarea>
+                        </div>
+                        <div class="cf-turnstile" data-sitekey="0x4AAAAAACobSoqwN4U6RZKj" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" style="margin-bottom: 15px;"></div>
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-lg">Submit Request</button>
+                        </div>
+                        <div id="formMessage" role="alert" style="display: none; padding: 20px; border-radius: 8px; margin-top: 20px; text-align: center; color: white;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <iframe src="https://www.google.com/maps?q=South+Atlanta,+Jonesboro,+GA&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="DC Metro Construction Location"></iframe>
+    </section>
+
+    <!-- Service Areas -->
+    <section class="section section-gray">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Service Areas</span>
+                <h2 class="section-title">Areas We Serve</h2>
+                <p class="section-subtitle">DC Metro Construction proudly serves the entire South Metro Atlanta.</p>
+            </div>
+            <div class="service-areas-grid">
+                <div class="service-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 15px;">Fulton &amp; South Fulton</h3>
+                    <p style="font-size: 0.9375rem;">Atlanta, East Point, College Park, Hapeville, Union City, Fairburn</p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 15px;">Clayton County</h3>
+                    <p style="font-size: 0.9375rem;">Jonesboro, Riverdale, Forest Park, Morrow, Lake City, Lovejoy</p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 15px;">Henry &amp; Fayette</h3>
+                    <p style="font-size: 0.9375rem;">McDonough, Stockbridge, Hampton, Fayetteville, Peachtree City, Locust Grove</p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 15px;">Extended South Metro</h3>
+                    <p style="font-size: 0.9375rem;">Newnan, Griffin, Coweta County, Spalding County</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="service-card" style="margin-bottom: 20px;">
+                    <h3 style="margin-bottom: 10px;">How do I get started with a project?</h3>
+                    <p>Simply fill out our contact form or give us a call. We'll schedule a free consultation to discuss your project requirements, timeline, and budget. From there, we'll provide a detailed proposal and estimate.</p>
+                </div>
+                <div class="service-card" style="margin-bottom: 20px;">
+                    <h3 style="margin-bottom: 10px;">Do you provide free estimates?</h3>
+                    <p>Yes, we provide free initial consultations and project estimates for all potential clients. Our detailed estimates include a comprehensive breakdown of all costs, timelines, and project phases.</p>
+                </div>
+                <div class="service-card" style="margin-bottom: 20px;">
+                    <h3 style="margin-bottom: 10px;">Are you licensed and insured?</h3>
+                    <p>DC Metro Construction maintains appropriate licensing and insurance for all projects.</p>
+                </div>
+                <div class="service-card" style="margin-bottom: 20px;">
+                    <h3 style="margin-bottom: 10px;">What is your warranty policy?</h3>
+                    <p>We stand behind our work with a comprehensive warranty on all workmanship. Specific warranty terms vary by project type but typically range from 1-5 years. We also honor all manufacturer warranties on materials and equipment.</p>
+                </div>
+                <div class="service-card">
+                    <h3 style="margin-bottom: 10px;">Can you work within my budget?</h3>
+                    <p>We work with clients across a range of budgets. During our initial consultation, we'll discuss your budget and provide value engineering suggestions to help you achieve your goals while staying within your financial parameters.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">&#9670;</span>
+                        <span class="logo-text">DC <span>Metro</span></span>
+                    </a>
+                    <p>Building excellence across South Metro Atlanta. Quality construction, on time and on budget.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#commercial">Commercial Construction</a></li>
+                        <li><a href="services.html#residential">Residential Construction</a></li>
+                        <li><a href="services.html#renovation">Renovations</a></li>
+                        <li><a href="services.html#design-build">Design-Build</a></li>
+                        <li><a href="services.html#management">Project Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DC Metro Construction. All Rights Reserved. | Powered by <a href="https://ipwebsolutions.net" target="_blank" rel="noopener" class="powered-by" style="display:inline-flex;align-items:center;gap:6px;vertical-align:middle;"><img src="images/ipw-logo-white.png" alt="IP Web Solutions" style="height:28px;vertical-align:middle;"> IP Web Solutions</a></p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <noscript><style>.service-card,.value-card,.team-card,.testimonial-card,.why-feature,.timeline-item{opacity:1}</style></noscript>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dcmetroconstructionga.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://dcmetroconstructionga.com/contact.html" }
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How do I get started with a project?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Simply fill out our contact form or give us a call. We'll schedule a free consultation to discuss your project requirements, timeline, and budget. From there, we'll provide a detailed proposal and estimate."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do you provide free estimates?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, we provide free initial consultations and project estimates for all potential clients. Our detailed estimates include a comprehensive breakdown of all costs, timelines, and project phases."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Are you licensed and insured?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "DC Metro Construction maintains appropriate licensing and insurance for all projects."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is your warranty policy?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We stand behind our work with a comprehensive warranty on all workmanship. Specific warranty terms vary by project type but typically range from 1-5 years. We also honor all manufacturer warranties on materials and equipment."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can you work within my budget?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We work with clients across a range of budgets. During our initial consultation, we'll discuss your budget and provide value engineering suggestions to help you achieve your goals while staying within your financial parameters."
+                }
+            }
+        ]
+    }
+    </script>
+    <script src="js/main.js?v=3ecdf9c5"></script>
+    <script src="https://ronb.ipwebsolutions.net/api/ga4.js" data-ga4="G-MFQFSL4HRY" async></script>
+    <script src="https://ronb.ipwebsolutions.net/api/tracker.js" data-business="dc-metro" defer></script>
+</body>
+</html>

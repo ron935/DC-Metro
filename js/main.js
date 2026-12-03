@@ -1,5 +1,5 @@
 /* =====================================================
-   DC Metro Construction - Main JavaScript
+   Trestle Construction Group - Main JavaScript
    ===================================================== */
 
 document.addEventListener('DOMContentLoaded', function() {
